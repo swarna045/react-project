@@ -1,5 +1,6 @@
 import React from "react";
 import "../styles/login.css";
+import { FiUser, FiLock,  FiUsers, FiHome, FiCheckCircle } from "react-icons/fi";
 
 function App() {
   return (
@@ -21,31 +22,43 @@ function App() {
         </p>
 
         <div className="feature-card">
-          <div className="icon">👥</div>
 
-          <div>
-            <h3>Staff Management</h3>
-            <p>Manage team members and permissions</p>
-          </div>
-        </div>
+  <div className="icon">
+    <FiUsers />
+  </div>
 
-        <div className="feature-card">
-          <div className="icon">🏪</div>
+  <div>
+    <h3>Staff Management</h3>
+    <p>Manage team members and permissions</p>
+  </div>
 
-          <div>
-            <h3>Franchise Control</h3>
-            <p>Monitor branch performance and operations</p>
-          </div>
-        </div>
+</div>
 
-        <div className="feature-card">
-          <div className="icon">✔</div>
+<div className="feature-card">
 
-          <div>
-            <h3>Customer Insights</h3>
-            <p>Track and manage customer relationships</p>
-          </div>
-        </div>
+  <div className="icon">
+    <FiHome />
+  </div>
+
+  <div>
+    <h3>Franchise Control</h3>
+    <p>Monitor branch performance and operations</p>
+  </div>
+
+</div>
+
+<div className="feature-card">
+
+  <div className="icon">
+    <FiCheckCircle />
+  </div>
+
+  <div>
+    <h3>Customer Insights</h3>
+    <p>Track and manage customer relationships</p>
+  </div>
+
+</div>
 
         {/* Background circles */}
         <div className="circle circle1"></div>
@@ -66,22 +79,38 @@ function App() {
           </p>
 
           <div className="input-group">
-            <label>Email</label>
 
-            <input
-              type="email"
-              placeholder="Enter your email"
-            />
-          </div>
+  <label>
+    <span className="required">*</span> Email
+  </label>
 
-          <div className="input-group">
-            <label>Password</label>
+  <div className="input-box">
+    <FiUser className="input-icon" />
 
-            <input
-              type="password"
-              placeholder="Enter your password"
-            />
-          </div>
+    <input
+      type="email"
+      placeholder="Enter your email"
+    />
+  </div>
+
+</div>
+
+<div className="input-group">
+
+  <label>
+    <span className="required">*</span> Password
+  </label>
+
+  <div className="input-box">
+    <FiLock className="input-icon" />
+
+    <input
+      type="password"
+      placeholder="Enter your password"
+    />
+  </div>
+
+</div>
 
           <button className="login-btn">
             Sign In to Dashboard
