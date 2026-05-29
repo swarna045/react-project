@@ -26,7 +26,7 @@
  
   color: rgba(0, 0, 0, 0.45);
 
-  font-size: 14px;
+  font-size: 12px;
 
   padding: 12px;
 
@@ -68,7 +68,7 @@
 
   margin-bottom: 8px;
 
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .filter-box select {
@@ -134,7 +134,7 @@
 
   color: #555;
 
-  font-size: 14px;
+  font-size: 12px;
 }
 
 .footer-links {
@@ -150,7 +150,7 @@
 
   cursor: pointer;
 
-  font-size: 14px;
+  font-size: 12px;
 }
 
 .footer-box {
@@ -158,4 +158,9 @@
   transition:
     transform 0.3s ease,
     box-shadow 0.3s ease;
+}
+
+.icon {
+  font-size: 26px;
+  margin-bottom: 10px;
 }

@@ -79,7 +79,7 @@ function StaffOverview() {
         <OverviewCard
           title="Divorce Docs"
           value="0"
-          color="#262525"
+          color="dc2626"
           icon={<FileText />}
         />
 

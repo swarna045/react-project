@@ -10,13 +10,19 @@
       seagreen);
   padding: 25px;
   border-radius: 16px;
-margin-top: 55px;
+margin-top: 25px;
 margin-left: 25px;
 margin-right: 25px;
+
   box-shadow:
     0 4px 12px rgba(0,0,0,0.08);
 
 }
-h3,p{
+h3{
     color: white;
+    font-size:x-large;
+}
+p{
+    color: white;
+    font-size: medium;
 }

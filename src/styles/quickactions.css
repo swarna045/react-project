@@ -13,7 +13,8 @@
 }
 
 .quick-actions h2 {
-
+font: size 18px;;
+font-weight: 500;
   margin-bottom: 25px;
 }
 
@@ -46,12 +47,16 @@
 
   font-size: 15px;
 
-  transition: 0.3s;
+  transition: all 0.3s ease;
 }
 
 .actions-buttons button:hover {
 
   transform: translateY(-2px);
+  color: #e91e63;
+  background-color: #ffffff;
+  border-color: #e91e63;
+
 }
 
 .pink-btn {
@@ -61,4 +66,14 @@
   color: white;
 
   border: none !important;
+}
+.pink-btn {
+  transition: all 0.3s ease;
+}
+
+.pink-btn:hover {
+  background: #ffffff !important;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  border-color: #e91e63;
 }

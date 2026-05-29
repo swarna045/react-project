@@ -11,6 +11,19 @@ import OrganizationPerformance from "../components/OrganizationPerformance";
 import RecentActivities from "../components/RecentActivities";
 import PendingTasks from "../components/PendingTasks";
 
+import {User, 
+  
+  Users2,
+  Clock,
+  ShoppingBag,
+  Building,
+  Store,
+  Calendar,
+  BellIcon,SplitIcon
+} from "lucide-react";
+
+
+
 import "../styles/dashboard.css";
 
 
@@ -34,18 +47,21 @@ function Dashboard() {
               title="Total Customers"
               value="748"
               color="#407af7"
+               icon={<User />}
             />
 
             <StatCard
               title="Active Accounts"
               value="730"
               color="#1cc359"
+               icon={<Users2 />}
             />
 
  <StatCard
               title="Customers Active From 24 Hrs"
-              value="₹0"
+              value="0"
               color="#0fc9d6"
+               icon={<Clock />}
             />
 
             <StatCard
@@ -59,24 +75,28 @@ function Dashboard() {
               title="Package Sales"
               value="1"
               color="#fa7b04"
+               icon={<ShoppingBag />}
             />
 
             <StatCard
               title="Total Staff"
               value="14"
               color="#0fc9d6"
+              icon={<Users2 />}
             />
 
  <StatCard
               title="HQ"
               value="1"
               color="#505252e3"
+              icon={<Building />}
             />
 
             <StatCard
               title="Branches"
               value="₹5"
               color="#4c46f0"
+              icon={<Store />}
             />
 
 
@@ -85,24 +105,28 @@ function Dashboard() {
               title="Franchises"
               value="2"
               color="#be1000"
+              icon={<SplitIcon />}
             />
 
             <StatCard
               title="Payment Alerts Today"
               value="0"
               color="#950303"
+              icon={<BellIcon />}
             />
 
  <StatCard
               title="Willing To Pay This Week"
               value="0"
               color="#300adce3"
+               icon={<Calendar />}
             />
 
             <StatCard
               title="Overdue Payment Follow-ups"
-              value="₹19"
+              value="19"
               color="#ef6211"
+              icon={<Clock />}
             />
 
 

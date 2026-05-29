@@ -47,9 +47,13 @@ body {
 }
 
 .logo {
-  width: 200px;
+  width: 100px;
 }
-
+.logo-text{
+font-size: 24px;
+color: #ffffff;
+padding-right: 25px;
+}
 .portal-text {
   color: white;
   font-size: 16px;
