@@ -1,0 +1,85 @@
+.package-box,
+.role-box,
+.organization-box,
+.activity-box,
+.pending-box {
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 2px 10px rgba(0,0,0,0.06);
+
+  margin-top: 30px;
+}
+
+.section-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+}
+
+.trend-btn {
+
+  padding: 8px 14px;
+
+  border-radius: 8px;
+
+  border: 1px solid #ddd;
+
+  background: white;
+}
+
+table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+th,
+td {
+
+  padding: 16px;
+
+  border-bottom:
+    1px solid #e5e7eb;
+
+  text-align: left;
+}
+
+thead {
+
+  background: #f3f4f6;
+}
+
+.role-tag {
+
+  border: 1px solid #ddd;
+
+  padding: 6px 10px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+}
+
+.activity-box ul,
+.pending-box ul {
+
+  margin-top: 20px;
+
+  padding-left: 20px;
+}
+
+.activity-box li,
+.pending-box li {
+
+  margin-bottom: 14px;
+}

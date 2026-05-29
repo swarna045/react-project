@@ -1,0 +1,22 @@
+.dashboard-content {
+  padding: 20px;
+}
+
+/* EXISTING CARD */
+
+.navbar {
+  background:linear-gradient(
+      135deg,#0568b9,
+      seagreen);
+  padding: 25px;
+  border-radius: 16px;
+margin-top: 55px;
+margin-left: 25px;
+margin-right: 25px;
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.08);
+
+}
+h3,p{
+    color: white;
+}
